@@ -17,9 +17,9 @@ tests/       # Tests con Vitest
 
 - ✅ Fase 1: Tests + Tooling (Vitest, oxlint, Prettier)
 - ✅ Fase 2: TypeScript + Script de procesamiento
-- Fase 2.5: Types + Tipado
-- Fase 3: Mejoras (archivo por libro, API npm, CLI)
-- Fase 4: README
+- ✅ Fase 2.5: Types + Tipado (type guards + helpers)
+- ✅ Fase 3: Mejoras (archivo por libro, API npm, CLI)
+- ✅ Fase 4: README
 
 ## Comandos
 
