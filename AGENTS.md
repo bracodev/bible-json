@@ -2,58 +2,41 @@
 
 ## Descripción del proyecto
 
-Bible JSON - traducción Reina Valera 1960. Cada libro es un archivo separado.
+Bible JSON - traducción Reina Valera 1960.
 
 ## Estructura
 
 ```
-origen/         # Archivos .txt fuente con versículos: (libro, capítulo, versículo, 'texto')
-procesados/     # Archivos .js procesados (actualmente vacíos/defectuosos)
-dist/           # Output JSON generado (futuro)
-src/            # Código TypeScript (futuro)
+origen/      # Archivos .txt fuente: (libro, capítulo, versículo, 'texto')
+dist/        # Output JSON generado
+src/         # Código TypeScript
+tests/       # Tests con Vitest
 ```
 
-## Roadmap (4 fases)
+## Roadmap
 
-### Fase 1: Tests + Tooling
+- ✅ Fase 1: Tests + Tooling (Vitest, oxlint, Prettier)
+- ✅ Fase 2: TypeScript + Script de procesamiento
+- Fase 2.5: Types + Tipado
+- Fase 3: Mejoras (archivo por libro, API npm, CLI)
+- Fase 4: README
 
-- Tests con Vitest
-- ESLint + Prettier
-- **NO modificar el código existente todavía**
-
-### Fase 2: TypeScript + Script
-
-- Migrar a TypeScript (`src/index.ts`)
-- Procesar todos los libros → JSON
-
-### Fase 2.5: Types + Tipado
-
-- Interfaces para validar estructura JSON
-
-### Fase 3: Mejoras
-
-- Archivo por libro, API npm, CLI
-
-### Fase 4: README
-
-- Documentación completa
-
-## Datos fuente
-
-- 66 libros en `origen/*.txt`
-- Formato: `(1, 1, 1, 'En el principio...')`
-- 22 arrays para 22 capítulos de Apocalipsis (referencia)
-
-## Comandos (post-fase 1)
+## Comandos
 
 ```bash
-npm test      # Ejecutar tests
-npm run lint  # Lintear código
-npm run build # Generar JSON (fase 2+)
+npm run build   # Generar JSON
+npm test        # Ejecutar tests
+npm run lint    # Lintear código
+npm run format  # Formatear código
 ```
+
+## Output
+
+- `dist/biblia.json` - Todos los 66 libros (1189 capítulos)
+- `dist/index.json` - Lista de libros disponibles
 
 ## Cosas que un agente podría perder
 
-- El `index.js` actual solo procesa "apocalipsis", no es genérico
-- Los archivos en `procesados/` están vacíos
-- Primero hay que agregar tests (fase 1) antes de tocar código
+- El `index.js` original solo procesa "apocalipsis", no es genérico
+- Los archivos en `procesados/` están vacíos (deprecated)
+- Build genera JSON en `dist/`, no en `procesados/`
