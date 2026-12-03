@@ -3,7 +3,17 @@
     "version": "1.0.1",
     "description": "Biblia Reina Valera 1960 en formato JSON",
     "type": "module",
-    "main": "dist/biblia.json",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        },
+        "./books": {
+            "import": "./dist/books/index.json"
+        }
+    },
     "scripts": {
         "build": "tsx src/index.ts",
         "build:bin": "esbuild src/cli/index.ts --bundle --platform=node --outfile=bin/bible-json.js --format=esm --external:commander && echo '#!/usr/bin/env node' | cat - bin/bible-json.js > bin/bible-json.tmp && mv bin/bible-json.tmp bin/bible-json.js && chmod +x bin/bible-json.js",
