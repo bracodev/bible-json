@@ -1,5 +1,10 @@
 # bible-json
 
+[![npm version](https://img.shields.io/npm/v/bible-json.svg)](https://www.npmjs.com/package/bible-json)
+[![npm license](https://img.shields.io/npm/l/bible-json.svg)](https://opensource.org/licenses/MIT)
+[![npm downloads](https://img.shields.io/npm/dm/bible-json.svg)](https://www.npmjs.com/package/bible-json)
+[![Bundle size](https://img.shields.io/bundlejs/size/bible-json)](https://bundlejs.com/?q=bible-json)
+
 Biblia Reina Valera 1960 en formato JSON.
 
 ## Instalación
@@ -70,10 +75,57 @@ getTotalChapters(bible);       // 1189
 getVerseCount(bible, 'genesis'); // 1533
 ```
 
-## Comandos
+## CLI
+
+### Instalación global
+
+```bash
+npm install -g bible-json
+```
+
+### Uso
+
+```bash
+bible-json --help
+bible-json --version
+
+# Listar todos los libros disponibles
+bible-json list
+
+# Ver información de un libro
+bible-json info juan
+
+# Buscar una palabra en toda la Biblia
+bible-json search "amor"
+
+# Buscar en un libro específico
+bible-json search "fe" --book genesis
+
+# Salida en formato JSON
+bible-json search "esperanza" --json
+
+# Generar archivos JSON (primera vez o actualizar)
+bible-json build
+
+# Generar solo un libro específico
+bible-json build juan
+```
+
+### Desarrollo local
+
+```bash
+# Desde el proyecto
+./bin/bible-json --help
+
+# O con npx (después de instalar dependencias)
+npx bible-json --help
+```
+
+## Comandos de desarrollo
 
 ```bash
 npm run build     # Genera los JSON
+npm run build:bin # Compila el CLI
 npm test          # Ejecuta tests
 npm run lint      # Lintea código
 npm run format    # Formatea código
@@ -82,10 +134,6 @@ npm run format    # Formatea código
 ## Contribuir
 
 Ver [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-## Issues
-
-- [CLI básico](https://github.com/bracodev/bible-json/issues/4)
 
 ## Licencia
 
