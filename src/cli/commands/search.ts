@@ -3,12 +3,7 @@
  */
 import { join } from 'path';
 import { readFileSync, existsSync } from 'fs';
-import { fileURLToPath } from 'url';
-import { dirname } from 'path';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const DIST_DIR = join(__dirname, '..', '..', '..', 'dist');
+import { DIST_DIR } from '../../parser.js';
 
 export function runSearch(query: string, options: { book?: string; json?: boolean }) {
     const indexPath = join(DIST_DIR, 'index.json');

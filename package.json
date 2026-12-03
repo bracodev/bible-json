@@ -6,6 +6,8 @@
     "main": "dist/biblia.json",
     "scripts": {
         "build": "tsx src/index.ts",
+        "build:bin": "esbuild src/cli/index.ts --bundle --platform=node --outfile=bin/bible-json.js --format=esm --external:commander && echo '#!/usr/bin/env node' | cat - bin/bible-json.js > bin/bible-json.tmp && mv bin/bible-json.tmp bin/bible-json.js && chmod +x bin/bible-json.js",
+        "prepublishOnly": "npm run build && npm run build:bin",
         "test": "vitest",
         "test:run": "vitest run",
         "lint": "oxlint .",
@@ -21,6 +23,7 @@
     "author": "Brayan Rincón",
     "license": "MIT",
     "devDependencies": {
+        "esbuild": "^0.28.2",
         "oxlint": "^1.96.0",
         "prettier": "^3.0.0",
         "tsx": "^4.23.15",
@@ -28,7 +31,7 @@
         "vitest": "^2.0.0"
     },
     "bin": {
-        "bible-json": "./src/cli/index.ts"
+        "bible-json": "./bin/bible-json.js"
     },
     "dependencies": {
         "commander": "^15.1.0"

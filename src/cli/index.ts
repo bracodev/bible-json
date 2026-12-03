@@ -3,16 +3,12 @@
  * Command-line interface for Bible JSON package
  */
 import { Command } from 'commander';
-import { readFileSync } from 'fs';
-import { join } from 'path';
+import { createRequire } from 'module';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const packageJson = JSON.parse(
-    readFileSync(join(__dirname, '..', '..', 'package.json'), 'utf-8'),
-);
+const require = createRequire(import.meta.url);
+const packageJson = require('../package.json');
 
 // Import commands
 import { runBuild } from './commands/build.js';

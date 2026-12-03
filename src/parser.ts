@@ -1,9 +1,33 @@
 import { readFileSync, readdirSync } from 'fs';
-import { join, basename, extname } from 'path';
+import { join, basename, extname, dirname } from 'path';
+import { fileURLToPath } from 'url';
 import type { Verse, BibleJson } from './types.js';
 
-const ORIGIN_DIR = join(import.meta.dirname, '../origen');
-const DIST_DIR = join(import.meta.dirname, '../dist');
+// Dynamic directories based on runtime location
+function getDir(): string {
+    return dirname(fileURLToPath(import.meta.url));
+}
+
+// Support both CLI mode and library mode
+function resolveDir(relativePath: string): string {
+    const baseDir = getDir();
+    // CLI: src/cli/ -> project root
+    // Library: src/ -> project root
+    let projectRoot: string;
+    
+    if (baseDir.includes('/cli/') || baseDir.includes('\\cli\\')) {
+        // Running from CLI, go up from bin/ or src/cli/
+        projectRoot = join(baseDir, '..', '..');
+    } else {
+        // Running as library, go up from src/
+        projectRoot = join(baseDir, '..');
+    }
+    
+    return join(projectRoot, relativePath);
+}
+
+const ORIGIN_DIR = resolveDir('origen');
+const DIST_DIR = resolveDir('dist');
 
 /**
  * Parse a single verse line
