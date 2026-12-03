@@ -1,0 +1,37 @@
+# Source
+src/
+tests/
+origen/
+
+# Config files
+.eslintrc*
+.oxlintrc*
+oxlintrc.json
+.prettierrc
+tsconfig*.json
+vitest.config.*
+
+# Tooling
+node_modules/
+*.log
+
+# Docs (already have LICENSE and README)
+AGENTS.md
+CONTRIBUTING.md
+
+# Git
+.git/
+.gitignore
+
+# Dev files
+*.test.ts
+*.test.js
+*.spec.ts
+*.spec.js
+
+# Temp
+*.tmp
+*.temp
+
+# Deprecated
+procesados/
