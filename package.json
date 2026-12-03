@@ -1,6 +1,6 @@
 {
     "name": "bible-json",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "description": "Biblia Reina Valera 1960 en formato JSON",
     "type": "module",
     "main": "dist/index.js",
