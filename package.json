@@ -1,12 +1,27 @@
 {
-  "name": "bible",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+    "name": "bible-json",
+    "version": "1.0.1",
+    "description": "Biblia Reina Valera 1960 en formato JSON",
+    "type": "module",
+    "main": "dist/biblia.json",
+    "scripts": {
+        "test": "vitest",
+        "test:run": "vitest run",
+        "lint": "oxlint .",
+        "lint:fix": "oxlint --fix .",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "keywords": [
+        "bible",
+        "json",
+        "reina-valera"
+    ],
+    "author": "Brayan Rincón",
+    "license": "MIT",
+    "devDependencies": {
+        "oxlint": "^1.96.0",
+        "prettier": "^3.0.0",
+        "vitest": "^2.0.0"
+    }
 }
