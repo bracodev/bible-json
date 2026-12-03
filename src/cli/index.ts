@@ -3,18 +3,23 @@
  * Command-line interface for Bible JSON package
  */
 import { Command } from 'commander';
-import { createRequire } from 'module';
-import { fileURLToPath } from 'url';
-import { dirname } from 'path';
 
-const require = createRequire(import.meta.url);
-const packageJson = require('../package.json');
+import { readFileSync } from 'fs';
+import { fileURLToPath } from 'url';
+import { dirname, join } from 'path';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+const packageJson = JSON.parse(
+    readFileSync(join(__dirname, '..', '..', 'package.json'), 'utf-8'),
+);
 
 // Import commands
 import { runBuild } from './commands/build.js';
 import { runList } from './commands/list.js';
 import { runInfo } from './commands/info.js';
 import { runSearch } from './commands/search.js';
+import { runRandom } from './commands/random.js';
 
 const program = new Command();
 
@@ -56,8 +61,23 @@ program
     .argument('<query>', 'Palabra a buscar')
     .option('-b, --book <book>', 'Buscar solo en un libro específico')
     .option('-j, --json', 'Salida en formato JSON')
+    .option('-c, --context <lines>', 'Número de versículos de contexto', '0')
     .action((query, options) => {
-        runSearch(query, { book: options.book, json: options.json });
+        runSearch(query, {
+            book: options.book,
+            json: options.json,
+            context: parseInt(options.context, 10),
+        });
+    });
+
+// Random command
+program
+    .command('random')
+    .description('Mostrar un versículo aleatorio')
+    .option('-b, --book <book>', 'Buscar solo en un libro específico')
+    .option('-j, --json', 'Salida en formato JSON')
+    .action((options) => {
+        runRandom({ book: options.book, json: options.json });
     });
 
 program.parse();
