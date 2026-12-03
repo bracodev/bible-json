@@ -24,7 +24,11 @@
         "oxlint": "^1.96.0",
         "prettier": "^3.0.0",
         "tsx": "^4.23.15",
+        "typescript": "^7.0.2",
         "vitest": "^2.0.0"
+    },
+    "bin": {
+        "bible-json": "./src/cli/index.ts"
     },
     "dependencies": {
         "commander": "^15.1.0"
