@@ -5,6 +5,7 @@
     "type": "module",
     "main": "dist/biblia.json",
     "scripts": {
+        "build": "tsx src/index.ts",
         "test": "vitest",
         "test:run": "vitest run",
         "lint": "oxlint .",
