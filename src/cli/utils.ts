@@ -1,7 +1,7 @@
 /**
  * CLI Utils - Shared utilities for CLI commands
  */
-import { readFileSync, existsSync } from 'fs';
+import { existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 

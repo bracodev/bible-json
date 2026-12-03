@@ -4,8 +4,6 @@
  */
 import { Command } from 'commander';
 import { createRequire } from 'module';
-import { fileURLToPath } from 'url';
-import { dirname } from 'path';
 
 const require = createRequire(import.meta.url);
 const packageJson = require('../package.json');
