@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🚨 Reportar abuso o seguridad"
+    url: https://github.com/bracodev/bible-json/security/advisories/new
+    about: "Reporta vulnerabilidades de seguridad o abuso de forma privada."
+  - name: "📦 Repositorio y documentación"
+    url: https://github.com/bracodev/bible-json#readme
+    about: "Consulta la guía de uso, API, CLI y ejemplos del proyecto."
+  - name: "🌐 Sitio web del autor"
+    url: https://braco.dev
+    about: "Más proyectos, herramientas y recursos de Brayan Rincón (bracodev)."

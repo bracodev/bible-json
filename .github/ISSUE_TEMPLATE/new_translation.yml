@@ -1,0 +1,47 @@
+name: "🌍 Solicitud de traducción / localización (i18n)"
+description: "Propón una nueva traducción bíblica o una mejora de localización/documentación."
+title: "[i18n]: "
+labels: ["i18n", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por ayudar a llevar **bible-json** a más idiomas y traducciones! 🌍
+        Por favor, verifica que la fuente propuesta tenga licencia o dominio público compatible.
+
+  - type: input
+    id: language_or_version
+    attributes:
+      label: "Idioma o versión solicitada"
+      description: "Ejemplo: NVI, LBLA, English (KJV), documentación en portugués, etc."
+      placeholder: "Ej.: Español - LBLA o Documentación - Português"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: "Tipo de solicitud"
+      options:
+        - "Nueva traducción bíblica (JSON)"
+        - "Traducción de documentación (README / guías)"
+        - "Corrección de texto o errata en versículo"
+        - "Localización de mensajes del CLI"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: "Fuente o referencia"
+      description: "Enlace a la fuente, licencia o detalles del texto a traducir."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Verificación inicial"
+      options:
+        - label: "He revisado que el texto sea de dominio público o tenga permisos adecuados (si aplica)."
+        - label: "Estoy dispuesto/a a colaborar con la revisión o el PR."

@@ -1,0 +1,43 @@
+name: "✨ Propuesta de función o mejora"
+description: "Sugiere una nueva característica, mejora de API, CLI o rendimiento."
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Nos encanta recibir ideas para hacer crecer **bible-json**! 🚀
+        Cuéntanos qué problema resuelve tu propuesta o cómo mejoraría el proyecto.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "¿Qué problema o necesidad resuelve?"
+      description: "Explica el contexto o la limitación actual."
+      placeholder: "Me gustaría poder filtrar versículos por rango de capítulos porque..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Solución propuesta"
+      description: "Describe cómo te imaginas que funcione esta nueva función o mejora."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternativas consideradas"
+      description: "¿Hay alguna otra forma en la que lo hayas intentado o resuelto temporalmente?"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: willing
+    attributes:
+      label: "¿Te gustaría colaborar en la implementación?"
+      options:
+        - label: "Sí, me gustaría enviar un Pull Request para esto."
+        - label: "Por ahora solo quiero compartir la idea."

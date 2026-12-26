@@ -1,0 +1,34 @@
+name: "💡 Idea abierta de contribución"
+description: "¿Quieres aportar algo distinto? Comparte tu idea abierta para la comunidad."
+title: "[Idea]: "
+labels: ["discussion", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este espacio es para propuestas abiertas: ejemplos de uso, integraciones,
+        tests, herramientas, guías o mejoras de comunidad. ¡Todas las ideas suman! 🙌
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Tu idea"
+      description: "Cuéntanos qué tienes en mente."
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: "¿Cómo beneficiaría al proyecto o a la comunidad?"
+      description: "Describe brevemente el valor que aportaría."
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Notas o referencias adicionales"
+      description: "Enlaces, repositorios relacionados o cualquier detalle extra."
+    validations:
+      required: false

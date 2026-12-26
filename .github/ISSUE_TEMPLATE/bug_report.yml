@@ -1,0 +1,59 @@
+name: "🐛 Reporte de error"
+description: "¿Encontraste un fallo? Cuéntanos para poder solucionarlo juntos."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por tomarte el tiempo de reportar este problema! 🙌
+        Mientras más detalles nos des, más rápido podremos reproducirlo y corregirlo.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "¿Qué ocurrió?"
+      description: "Describe de forma clara y sencilla el error que encontraste."
+      placeholder: "Al ejecutar bible-json search 'amor' esperaba ver los versículos, pero..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducir"
+      description: "¿Cómo podemos ver el mismo error?"
+      placeholder: |
+        1. Instalar el paquete con `npm install bible-json`
+        2. Ejecutar el comando o código '...'
+        3. Observar el error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Comportamiento esperado"
+      description: "¿Qué debería haber pasado en lugar del error?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Entorno"
+      description: "Indica versión de Node.js, sistema operativo y versión de bible-json."
+      placeholder: |
+        - bible-json: v1.x.x
+        - Node.js: v20+
+        - SO: Ubuntu / Windows / macOS
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Contexto adicional o capturas"
+      description: "Logs, capturas de pantalla o cualquier dato extra que ayude."
+    validations:
+      required: false
