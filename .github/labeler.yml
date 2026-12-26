@@ -1,0 +1,25 @@
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - "docs/**"
+          - "LICENSE"
+          - "NOTICE"
+
+i18n:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.en.md"
+          - "**/*.es.md"
+          - "locales/**"
+          - "i18n/**"
+          - "translations/**"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/workflows/**"
+          - ".github/labeler.yml"
+          - ".github/CODEOWNERS"
+          - ".github/ISSUE_TEMPLATE/**"
+          - ".github/PULL_REQUEST_TEMPLATE.md"
