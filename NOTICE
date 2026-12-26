@@ -1,0 +1,12 @@
+bible-json
+Copyright (c) 2026 Brayan Rincón (bracodev) - https://braco.dev
+
+This product includes software originally developed by:
+Copyright (c) 2018 José Vladimir Vanegas Pila
+
+--------------------------------------------------------------------------------
+Licensed under the MIT License. See the LICENSE file in the root directory of
+this repository for the full license text.
+
+TypeScript migration, refactoring, CLI, tests, and ongoing maintenance by
+Brayan Rincón (https://github.com/bracodev/bible-json).
