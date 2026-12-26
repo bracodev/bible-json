@@ -1,0 +1,27 @@
+name: "Welcome First-Time Contributors"
+
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    if: github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome message
+        uses: actions/first-interaction@v1
+        with:
+          repo-token: "${{ secrets.GITHUB_TOKEN }}"
+          issue-message: |
+            ¡Hola @${{ github.actor }}! 👋 ¡Gracias por abrir tu primer issue en **bible-json**!
+            Revisaremos tu reporte o propuesta lo antes posible. Mientras tanto, si quieres aportar más contexto, siéntete libre de comentar aquí. 🙌
+          pr-message: |
+            ¡Hola @${{ github.actor }}! 🎉 ¡Muchas gracias por enviar tu primer Pull Request a **bible-json**!
+            Agradecemos muchísimo tu contribución. Pronto revisaremos los cambios y te dejaremos comentarios. 🚀
