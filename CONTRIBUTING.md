@@ -1,57 +1,63 @@
-# Contributing to bible-json
+# 🤝 Contributing to bible-json
 
-¡Gracias por tu interés en contribuir! 🎉
+> [Español](./CONTRIBUTING.md) | **English**
 
-## Cómo contribuir
+Thank you for your interest in contributing to **bible-json**! Your help makes this project better for everyone. 🎉
 
-### 1. Reportar bugs
+---
 
-Usa los [issues](https://github.com/bracodev/bible-json/issues) para reportar bugs. Incluye:
-- Descripción clara del problema
-- Pasos para reproducir
-- Expected vs actual behavior
+## 🛠️ How to Contribute
 
-### 2. Sugerir features
+### 1. 🐛 Reporting Bugs
 
-Antes de crear un PR grande, crea un issue para discutir la idea.
+Use [issues](https://github.com/bracodev/bible-json/issues) to report bugs. Please include:
+- A clear description of the problem
+- Steps to reproduce it
+- Expected vs. actual behavior
 
-### 3. Pull Requests
+### 2. 💡 Suggesting Features
 
-1. Fork el repositorio
-2. Crea una rama: `git checkout -b feat/mi-feature`
-3. Haz tus cambios
-4. Asegúrate que tests y lint pasen
-5. Commit con mensajes claros
-6. Push y crea un Pull Request
+Before opening a large Pull Request, please open an [issue](https://github.com/bracodev/bible-json/issues) to discuss the idea and make sure it aligns with the project's direction.
+
+### 3. 🔀 Pull Requests
+
+1. Fork the repository
+2. Create a branch: `git checkout -b feat/my-feature`
+3. Make your changes
+4. Make sure tests and lint checks pass
+5. Commit your changes with clear messages
+6. Push your branch and open a Pull Request
 
 ```bash
 # Development workflow
 npm test        # Run tests
-npm run lint    # Lint
-npm run format  # Format
-npm run build   # Build
+npm run lint    # Run linter
+npm run format  # Format code
+npm run build   # Build project
 ```
 
-### 4. Áreas que necesitan ayuda
+### 4. 🎯 Areas That Need Help
 
-- [ ] CLI básico ([Issue #4](https://github.com/bracodev/bible-json/issues/4))
-- [ ] Búsqueda de versículos
-- [ ] Más traducciones (NVI, LBLA, etc.)
-- [ ] Tests adicionales
-- [ ] Documentación
+- [ ] Basic CLI ([Issue #4](https://github.com/bracodev/bible-json/issues/4))
+- [ ] Verse search
+- [ ] More translations (NVI, LBLA, etc.)
+- [ ] Additional tests
+- [ ] Documentation
 
-## Estándares de código
+---
 
-- Usamos Prettier para formateo
-- Usamos oxlint para linting
-- TypeScript con strict mode
-- Tests requeridos para nueva funcionalidad
+## 📏 Code Standards
 
-## Commits
+- We use **Prettier** for code formatting
+- We use **oxlint** for linting
+- **TypeScript** with strict mode enabled (`strict: true`)
+- **Tests** are required for any new functionality
 
-Seguimos [Conventional Commits](https://www.conventionalcommits.org/):
+## 💬 Commits
 
-```
+We follow [Conventional Commits](https://www.conventionalcommits.org/):
+
+```text
 feat: add new feature
 fix: resolve bug
 docs: update documentation
@@ -59,6 +65,10 @@ test: add tests
 refactor: code refactoring
 ```
 
-## Código de conducta
+## ❤️ Code of Conduct
 
-Sé respetuoso y constructivo. Welcome to all contributions!
+Be respectful and constructive in all interactions. All contributions are welcome!
+
+---
+
+Maintained by **[bracodev](https://braco.dev)** 🌐 · Licensed under [MIT](./LICENSE).
