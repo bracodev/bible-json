@@ -26,7 +26,7 @@ function resolveDir(relativePath: string): string {
     return join(projectRoot, relativePath);
 }
 
-const ORIGIN_DIR = resolveDir('origen');
+const ORIGIN_DIR = resolveDir('origin');
 const DIST_DIR = resolveDir('dist');
 
 /**
@@ -96,7 +96,7 @@ function getBookName(filename: string): string {
 }
 
 /**
- * Process all books from origen/ directory
+ * Process all books from origin/ directory
  */
 export function processAllBooks(): BibleJson {
     const bible: BibleJson = {};

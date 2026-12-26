@@ -46,7 +46,7 @@ const bible = await response.json();
 ## 🗂️ Estructura
 
 ```text
-origen/           # Archivos fuente .txt
+origin/           # Archivos fuente .txt
 dist/             # Output JSON
 ├── biblia.json   # Todos los libros
 ├── index.json    # Índice de libros

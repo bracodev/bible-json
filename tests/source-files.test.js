@@ -3,10 +3,10 @@ import { readdir, readFile } from 'fs/promises';
 import { join } from 'path';
 import { parseVerse } from './parser.test.js';
 
-const ORIGIN_DIR = join(import.meta.dirname, '../origen');
+const ORIGIN_DIR = join(import.meta.dirname, '../origin');
 
-describe('Archivos fuente (origen/)', () => {
-    it('debería tener archivos .txt en origen/', async () => {
+describe('Archivos fuente (origin/)', () => {
+    it('debería tener archivos .txt en origin/', async () => {
         const files = await readdir(ORIGIN_DIR);
         const txtFiles = files.filter((f) => f.endsWith('.txt'));
 
